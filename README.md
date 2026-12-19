@@ -72,4 +72,4 @@ Collecte de données par API · ETL avec Dataiku (Stack, Distinct, Prepare, Join
 
 ## Auteur
 
-**Boubacar Dembele**, Université Toulouse Capitole
+**Boubacar Dembele**, étudiant en data chez Decode · [LinkedIn](https://www.linkedin.com/in/boubacar-sidiki-dembele-b55069251/)
