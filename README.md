@@ -8,7 +8,11 @@ Projet data de bout en bout sur les ventes de deux distributeurs automatiques (u
 
 > **En bref** : 2 468 ventes pour 3 065 € de chiffre d'affaires. Les pauses du matin (9h-12h) et de l'après-midi (14h-17h) font les deux tiers des ventes, et 94 % des paiements se font sans contact.
 
-<!-- Ajoute ici une capture du tableau de bord : ![Tableau de bord EasyMeal](docs/dashboard.png) -->
+![Aperçu des analyses EasyMeal : chiffre d'affaires par créneau, par catégorie, par semaine et par moyen de paiement](docs/apercu_analyses.png)
+
+*Aperçu des analyses, généré en Python à partir des données nettoyées. Le tableau de bord interactif complet est dans `tableau/easymeal_dashboard.twbx`.*
+
+<!-- Ajoute ici la capture du tableau de bord Tableau : ![Tableau de bord EasyMeal](docs/dashboard_tableau.png) -->
 
 ## Questions traitées
 
