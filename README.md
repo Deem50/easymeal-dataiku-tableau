@@ -8,11 +8,9 @@ Projet data de bout en bout sur les ventes de deux distributeurs automatiques (u
 
 > **En bref** : 2 468 ventes pour 3 065 € de chiffre d'affaires. Les pauses du matin (9h-12h) et de l'après-midi (14h-17h) font les deux tiers des ventes, et 94 % des paiements se font sans contact.
 
-![Aperçu des analyses EasyMeal : chiffre d'affaires par créneau, par catégorie, par semaine et par moyen de paiement](docs/apercu_analyses.png)
+![Tableau de bord Tableau EasyMeal : chiffre d'affaires par créneau, par catégorie, par semaine avec tendance, et par moyen de paiement](docs/dashboard_tableau.png)
 
-*Aperçu des analyses, généré en Python à partir des données nettoyées. Le tableau de bord interactif complet est dans `tableau/easymeal_dashboard.twbx`.*
-
-<!-- Ajoute ici la capture du tableau de bord Tableau : ![Tableau de bord EasyMeal](docs/dashboard_tableau.png) -->
+*Le tableau de bord Tableau. Le classeur interactif complet, avec ses filtres machine et période, est dans `tableau/easymeal_dashboard.twbx`.*
 
 ## Questions traitées
 
@@ -43,7 +41,7 @@ Dataiku : Import ▸ Stack ▸ Distinct ▸ Prepare ▸ Join ▸ Export
         │     catégorie de produit, libellés de paiement, repérage des anomalies
         │   • Join : référentiel des machines
         ▼
-Tableau : 4 feuilles, panier moyen et un tableau de bord
+Tableau : 4 feuilles (créneau, catégorie, évolution avec tendance, paiement) et un tableau de bord
 ```
 
 ## Contenu du dépôt
